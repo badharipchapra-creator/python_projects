@@ -1,0 +1,18 @@
+<html>
+    <body>
+        <h1> My First Javascript</h1>
+        <p > Java Script can change the value of the src attribute of an image.</p>
+        <img id="bulb" src="bulboff" width="200px">
+        <button type="button" onclick="bulbon()">On</button>
+        <button type="button" onclick="bulboff()">Off</button>
+        <script>
+            function bulbon(){
+                document.getElementById('bulb').src="bulbon";
+            }
+            function bulboff(){
+                document.getElementById('bulb').src="bulboff";
+            }
+        </script>
+
+    </body>
+</html>
